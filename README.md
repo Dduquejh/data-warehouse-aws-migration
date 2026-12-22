@@ -60,8 +60,8 @@ rama que se despliega debe estar en GitHub.
 ## 2. Configuración
 
 ```bash
-git clone https://github.com/Dduquejh/Taller-DataWarehouse-DE-20262.git
-cd Taller-DataWarehouse-DE-20262/terraform
+git clone https://github.com/Dduquejh/data-warehouse-aws-migration.git
+cd data-warehouse-aws-migration/terraform
 cp terraform.tfvars.example terraform.tfvars
 curl -s https://checkip.amazonaws.com     # IP pública del equipo
 ```

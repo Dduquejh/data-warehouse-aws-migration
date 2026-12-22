@@ -189,7 +189,7 @@ variable "key_name" {
 variable "repo_url" {
   description = "URL HTTPS del repositorio que se clona en la instancia"
   type        = string
-  default     = "https://github.com/Dduquejh/Taller-DataWarehouse-DE-20262.git"
+  default     = "https://github.com/Dduquejh/data-warehouse-aws-migration.git"
 }
 
 variable "repo_branch" {

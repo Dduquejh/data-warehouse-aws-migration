@@ -7,7 +7,7 @@ aws_profile  = "admin"
 project_name = "ecommerce-dw"
 
 # Rama del repo que clona la instancia (debe estar en GitHub).
-repo_url    = "https://github.com/Dduquejh/Taller-DataWarehouse-DE-20262.git"
+repo_url    = "https://github.com/Dduquejh/data-warehouse-aws-migration.git"
 repo_branch = "main"
 
 # IP propia para abrir el UI de Airflow sin túnel (opcional):
